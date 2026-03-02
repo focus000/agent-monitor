@@ -1,9 +1,12 @@
 node_modules/
 dist/
+dist-server/
 .next/
 .turbo/
 *.db
 *.db-journal
+*.db-wal
+*.db-shm
 .env
 .env.local
 *.log
