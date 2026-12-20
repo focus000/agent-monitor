@@ -1,5 +1,7 @@
 # Agent Monitor
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 A lightweight personal monitoring system for Claude Code CLI instances running across multiple devices. Centrally monitor agent sessions, approve permission requests remotely, and receive push notifications — all from a single web dashboard.
 
 ## Architecture
@@ -152,4 +154,4 @@ curl -X POST http://localhost:3000/api/notification-channels \
 
 ## License
 
-MIT
+MITNC-1.0 (`LICENSE`)
